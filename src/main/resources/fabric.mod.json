@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "basescout",
+  "version": "${version}",
+  "name": "BaseScout",
+  "description": "Base-finding-only client: scores loaded chunks by player-built block entities, with a click GUI and HUD.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.basescout.BaseScoutClient"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
